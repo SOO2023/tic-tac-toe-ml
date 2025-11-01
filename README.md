@@ -114,6 +114,8 @@ Player plays O in 0
 
 ## Author
 
-**[Samson Olaide]**
-Backend Developer | Python Enthusiast
+## Author
+
+**Samson Olaide**  
+Backend Developer | Python Enthusiast  
 [GitHub](https://github.com/SOO2023)
