@@ -52,7 +52,7 @@ winning_options = [
 ### 1. Clone this repository
 
 ```bash
-git clone https://github.com/<your-username>/tic-tac-toe-ai.git
+git clone https://github.com/SOO2023/tic-tac-toe-ai.git
 cd tic-tac-toe-ai
 ```
 
